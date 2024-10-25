@@ -1,4 +1,6 @@
-![maine moon](sm47ucg7.png)
+
+![sm47ucg7](https://github.com/user-attachments/assets/f1b901ba-0766-4875-906c-32ca34f4214d)
+
 >Origin - Maine, United States
 
 The Maine Coon is a large domesticated cat breed. One of the oldest natural breeds in North America, the breed originated in the U.S. state of Maine, where it is the official state cat.
@@ -11,7 +13,9 @@ The Maine Coon is one of the largest domesticated cats. It has a distinctive **p
 
 ## Rise of Maine Coon ##
 
-![Cosey](5y3d9258.png)
+
+![5y3d9258](https://github.com/user-attachments/assets/444f8275-8927-4774-9b00-dff13c32855b)
+
 
 (_On 8 May 1895, the first North American cat show was hosted at **Madison Square Garden in New York City**. A female Maine Coon brown tabby, named Cosey, was entered into the show. Owned by Mrs. Fred Brown, Cosey won the silver collar and medal and was named Best in Show._)
 
