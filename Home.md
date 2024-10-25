@@ -1,24 +1,9 @@
 
-![sm47ucg7](https://github.com/user-attachments/assets/f1b901ba-0766-4875-906c-32ca34f4214d)
+![cat-1727444643965-4210](https://github.com/user-attachments/assets/a93ae6bb-d8bb-4813-86f2-a0af9d0b84ba)
 
->Origin - Maine, United States
+>Temporal range: 9,500 years ago – present
 
-The Maine Coon is a large domesticated cat breed. One of the oldest natural breeds in North America, the breed originated in the U.S. state of Maine, where it is the official state cat.
+The **felis catus**, also known as the _house cat_ or _domestic cat_, is a tiny **carnivorous mammal** that has been tamed. Within the **Felidae** family, it is the sole domesticated species. Recent developments in genetics and archeology have demonstrated that the domestication of cats took place in the Near East circa _7500 BC_. It is frequently kept as a farm cat and house pet, but it also roams free as a feral cat, staying away from people. The cat is prized by people for its company and its capacity to eliminate rodents; its retractable claws are designed to take down small game such as **mice** and **rats**. Its physique is _robust_ and _flexible_, its reflexes are _fast_, its teeth are _keen_, and its sense of _smell_ and _night vision_ are excellent. This species is sociable, but a **lone predator** and a 
+**crepuscular hunter**. Body language and vocalizations such as _meowing_, _purring_, _trilling_, _hissing_, _growling_, and grunting are examples of how cats communicate. It is capable of hearing sounds that are too high in frequency or too weak for human hearing, as those produced by small mammals. Pheromones are sensed and secreted by it.
 
-The Maine Coon is a large and social cat, which could be the reason why it has a reputation of being referred to as "_the gentle giant_." The Maine Coon is predominantly known for its size and dense coat of fur which helps it survive in the harsh climate of Maine. The Maine Coon is often cited as having "_dog-like_" characteristics.
-
-## History ##
-
-The Maine Coon is one of the largest domesticated cats. It has a distinctive **physical appearance** and **valuable hunting skills**. The breed was popular in cat shows in the late 19th century, but its existence became threatened when long-haired breeds from overseas were introduced in the early 20th century. The Maine Coon has since made a comeback, in 2020 becoming the third most popular pedigree cat breed in the world.
-
-## Rise of Maine Coon ##
-
-
-![5y3d9258](https://github.com/user-attachments/assets/444f8275-8927-4774-9b00-dff13c32855b)
-
-
-(_On 8 May 1895, the first North American cat show was hosted at **Madison Square Garden in New York City**. A female Maine Coon brown tabby, named Cosey, was entered into the show. Owned by Mrs. Fred Brown, Cosey won the silver collar and medal and was named Best in Show._)
-
-The first mention of Maine Coon cats in a literary work was in 1861, in Frances Simpson's **The Book of the Cat** (1903). _F.R. Pierce_, who owned several Maine Coons, wrote a chapter about the breed. During the late 1860s, farmers located in Maine told stories about their cats and held the "Maine State Champion Coon Cat" contest at the local Skowhegan Fair. That's when the breed popularity began to rise as it was popular in shows.
-
-With the arrival of other long-haired breeds like the Middle Eastern Persian in the early 20th century, the Maine Coon's popularity declined. No Maine Coon has won a national cat exhibition in over 40 years since 1911 in Portland, Oregon. The breed was rarely seen after that. The breed was proclaimed extinct in the 1950s due to its rapid decline, however this was regarded overdone and premature.
+In temperate regions, female domestic cats can give birth to kittens from spring to late fall, and in tropical regions, they can do so year-round. The typical litter size consists of two to five kittens. Cat fancy is the pastime of breeding domestic cats to compete in shows as recognized animals.
