@@ -1,5 +1,7 @@
 Maine Coon (American Longhair)
-maine moon
+
+![sm47ucg7](https://github.com/user-attachments/assets/71558c7f-7003-47b0-b801-79a374e2afdb)
+
 
 Origin - Maine, United States
 
@@ -10,7 +12,9 @@ The Maine Coon is a large and social cat, which could be the reason why it has a
 History
 The Maine Coon is one of the largest domesticated cats. It has a distinctive physical appearance and valuable hunting skills. The breed was popular in cat shows in the late 19th century, but its existence became threatened when long-haired breeds from overseas were introduced in the early 20th century. The Maine Coon has since made a comeback, in 2020 becoming the third most popular pedigree cat breed in the world.
 
-Rise of Maine Coon
+Rise of
+![5y3d9258](https://github.com/user-attachments/assets/db21ade5-1d38-47d3-a158-6b12b335feee)
+
 Cosey
 
 (On 8 May 1895, the first North American cat show was hosted at Madison Square Garden in New York City. A female Maine Coon brown tabby, named Cosey, was entered into the show. Owned by Mrs. Fred Brown, Cosey won the silver collar and medal and was named Best in Show.)
