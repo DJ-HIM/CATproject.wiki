@@ -15,6 +15,5 @@ The first members of the breed to be exhibited in England were brought there fro
 Once a comparatively obscure breed, the Abyssinian had become one of the top five most popular cat breeds by 2016.
 
 ## Appearance ##
-![Siamese2](https://github.com/user-attachments/assets/7eccaeaa-3eb0-468e-89a7-100ea425efc7)
 
 The Abyssinian is a lithe, fine-boned, muscular, medium to large sized cat. The average weight is 10 lb (4.5 kg) ranging between 8–12 lb (3.6–5.4 kg) with height ranging between 8–10 in (20–25 cm). The head is moderately wedge-shaped, with a slight break at the muzzle, and nose and chin ideally forming a straight vertical line when viewed in profile. They have alert, relatively large pointed ears. The eyes are almond-shaped and are gold, green, hazel or copper depending on coat colour. The legs tend to be long in proportion to a graceful body, with small oval paws; the tail is likewise long and tapering.
